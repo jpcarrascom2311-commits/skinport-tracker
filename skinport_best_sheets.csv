@@ -1,16 +1,16 @@
 market_hash_name,cost_basis,best_field,best_value,distance_to_cost,last_value,method,n_samples
-StatTrak SG 553 | Darkwing (Minimal Wear),1.92,median_7d,1.92,0.00,1.73,closest_to_cost_median_7d_iqr,60
-Tec-9 | Jambiya (Minimal Wear),0.86,median_7d,0.94,0.08,0.97,closest_to_cost_median_7d_iqr,60
-Galil AR | Chromatic Aberration (Minimal Wear),8.08,median_7d,7.07,1.01,6.09,closest_to_cost_median_7d_iqr,60
-AUG | Death by Puppy (Minimal Wear),5.74,median_7d,4.29,1.45,3.66,closest_to_cost_median_7d_iqr,59
-XM1014 | Run Run Run (Factory New),3.85,median_7d,2.03,1.82,,closest_to_cost_median_7d_iqr,51
-StatTrak AWP | Fever Dream (Minimal Wear),25.70,median_7d,23.04,2.66,17.62,closest_to_cost_median_7d_iqr,55
-StatTrak AK-47 | Nightwish (Minimal Wear),70.15,median_7d,67.18,2.97,54.21,closest_to_cost_median_7d_iqr,60
-MP7 | Smoking Kills (Minimal Wear),15.34,median_7d,12.04,3.30,11.48,closest_to_cost_median_7d_iqr,60
-The Elite Mr. Muhlik | Elite Crew,12.86,median_7d,8.54,4.32,6.71,closest_to_cost_median_7d_iqr,60
-Special Agent Ava | FBI,22.17,median_7d,17.37,4.80,15.91,closest_to_cost_median_7d_iqr,60
-Desert Eagle | Kumicho Dragon (Minimal Wear),31.75,median_7d,25.59,6.16,22.88,closest_to_cost_median_7d_iqr,60
-M4A4 | Temukau (Field-Tested),34.84,median_7d,28.00,6.84,25.94,closest_to_cost_median_7d_iqr,60
-Broken Fang Gloves | Needle Point (Well-Worn),64.05,median_7d,48.14,15.91,36.86,closest_to_cost_median_7d_iqr,56
-MP9 | Latte Rush (Field-Tested),33.69,median_7d,9.41,24.28,8.11,closest_to_cost_median_7d_iqr,60
-Paracord Knife | Slaughter (Factory New),159.64,median_7d,133.63,26.01,102.43,closest_to_cost_median_7d_iqr,59
+StatTrak SG 553 | Darkwing (Minimal Wear),1.92,median_7d,1.92,0.00,1.75,closest_to_cost_median_7d_iqr,60
+Tec-9 | Jambiya (Minimal Wear),0.86,median_7d,0.94,0.08,0.96,closest_to_cost_median_7d_iqr,60
+Galil AR | Chromatic Aberration (Minimal Wear),8.08,median_7d,7.07,1.01,6.17,closest_to_cost_median_7d_iqr,60
+AUG | Death by Puppy (Minimal Wear),5.74,median_7d,4.29,1.45,3.70,closest_to_cost_median_7d_iqr,59
+XM1014 | Run Run Run (Factory New),3.85,median_7d,2.03,1.82,,closest_to_cost_median_7d_iqr,50
+StatTrak AK-47 | Nightwish (Minimal Wear),70.15,median_7d,67.18,2.97,53.09,closest_to_cost_median_7d_iqr,60
+MP7 | Smoking Kills (Minimal Wear),15.34,median_7d,12.04,3.30,11.22,closest_to_cost_median_7d_iqr,60
+StatTrak AWP | Fever Dream (Minimal Wear),25.70,median_7d,22.36,3.34,17.62,closest_to_cost_median_7d_iqr,55
+The Elite Mr. Muhlik | Elite Crew,12.86,median_7d,8.47,4.39,6.96,closest_to_cost_median_7d_iqr,60
+Special Agent Ava | FBI,22.17,median_7d,17.37,4.80,15.99,closest_to_cost_median_7d_iqr,60
+Desert Eagle | Kumicho Dragon (Minimal Wear),31.75,median_7d,25.01,6.74,21.51,closest_to_cost_median_7d_iqr,60
+M4A4 | Temukau (Field-Tested),34.84,median_7d,27.91,6.93,25.83,closest_to_cost_median_7d_iqr,60
+Broken Fang Gloves | Needle Point (Well-Worn),64.05,median_7d,48.14,15.91,36.87,closest_to_cost_median_7d_iqr,56
+MP9 | Latte Rush (Field-Tested),33.69,median_7d,9.41,24.28,7.91,closest_to_cost_median_7d_iqr,60
+Paracord Knife | Slaughter (Factory New),159.64,median_7d,133.63,26.01,104.81,closest_to_cost_median_7d_iqr,59
